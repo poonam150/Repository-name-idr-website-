@@ -1,0 +1,216 @@
+html{
+scroll-behavior:smooth;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter', sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#111;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+ max-width: 1200px;
+
+position:sticky;
+top:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 8%;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+z-index:1000;
+margin :auto;
+
+}
+
+.navbar nav a{
+margin-left:25px;
+text-decoration:none;
+color:#111;
+font-weight:500;
+transition:0.3s;
+}
+
+.navbar nav a:hover{
+color:#ff6b00;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:700;
+font-size:18px;
+color:#111;
+letter-spacing:0.5px;
+}
+
+.logo img{
+height:42px;
+width:auto;
+}
+
+.logo span{
+color:#111;
+}
+
+.logo span strong{
+color:#ff6b00;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 8%;
+background:linear-gradient(135deg,#f7f7f7,#ffffff);
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+max-width:650px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:14px 28px;
+border:none;
+background:#ff6b00;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:6px;
+transition:0.3s;
+
+}
+
+.hero button:hover{
+transform:translateY(-2px);
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* ABOUT */
+
+.about{
+padding:80px 10%;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+/* SERVICES */
+
+.services{
+padding:80px 8%;
+text-align:center;
+background:#fafafa;
+}
+
+.cards{
+margin-top:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+cursor:pointer;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 20px rgba(0,0,0,0.06);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* COMMUNITY */
+
+.community{
+padding:80px 10%;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 8%;
+background:#f7f7f7;
+text-align:center;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:20px;
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+form button{
+background:#ff6b00;
+color:white;
+border:none;
+padding:12px;
+cursor:pointer;
+border-radius:6px;
+}
+
+form button:hover{
+background:#e55d00;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+color:white;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+.navbar nav{
+display:none;
+}
+
+}
